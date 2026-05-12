@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="MzansiPayrollSystem/MzansiPayrollSystem.csproj" />
+  <Project Path="MzansiPayrollTests/MzansiPayrollTests.csproj" />
+</Solution>
